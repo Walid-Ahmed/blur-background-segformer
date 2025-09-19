@@ -6,6 +6,7 @@ This repository provides two Python scripts that blur the background of images u
 
 - Colab notebook: https://colab.research.google.com/drive/1FiGX4JZexe8LqyfHq2ZT6Z3DGI-TnxwB?usp=sharing  
 - Hugging Face Space: https://huggingface.co/spaces/Walid-Ahmed/Clothes_segmentation
+- Repo  https://github.com/Walid-Ahmed/blur-background-segformer
 
 
 ## Model Used
